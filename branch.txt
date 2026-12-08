@@ -1,2 +1,3 @@
 Working with Git branches.
 GitHub branch practice completed.
+Additional GitHub changes.
